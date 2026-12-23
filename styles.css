@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--green:#145b4c;--ink:#172846;--line:#c8dcd7}
+body{margin:0;color:var(--ink);background:#f8fbf9;font:1.13rem/1.65 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+a{color:var(--green);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #995300;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-8rem;padding:.7rem;background:white}
+.skip:focus{top:.5rem}
+header{background:white;border-bottom:1px solid var(--line)}
+nav,footer{max-width:65rem;margin:auto;padding:1rem 5%;display:flex;align-items:center;gap:clamp(.65rem,3vw,2rem);flex-wrap:wrap;font-size:1rem}
+nav a,.action{font-weight:650;text-decoration:none;padding:.55rem 0}
+nav a[aria-current],nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+nav .brand{margin-right:auto;display:inline-flex;align-items:center;gap:.45rem;font-size:1.26rem;font-weight:790;color:var(--ink);text-decoration:none}
+.brand span{display:inline-grid;place-items:center;background:var(--green);color:white;border-radius:32%;width:1.8rem;height:1.8rem;font:bold 1.65rem/1 system-ui}
+main{width:min(90%,44rem);margin:clamp(2rem,7vw,5rem) auto 5rem}
+.edition{font-size:.94rem;color:var(--green);font-weight:700;letter-spacing:.035em}
+.date{font-size:1rem;color:#425468}
+h1,h2{line-height:1.18;letter-spacing:-.03em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:.7rem 0 1.3rem}
+h2{font-size:clamp(1.48rem,4vw,1.9rem);margin:2.2rem 0 .85rem}
+.intro{font-size:1.22rem}
+p{margin:.4rem 0 1.1rem}
+ul{padding-left:1.35rem}
+li{margin:.7rem 0;padding-left:.2rem}
+li::marker{color:var(--green)}
+.notice{padding:1.3rem 1.5rem;background:#e1f3eb;border-left:4px solid var(--green);border-radius:.3rem 1rem 1rem .3rem;margin:1.7rem 0}
+.notice p:last-child{margin-bottom:0}
+.notice strong{display:block;color:#154e43}
+.action{display:inline-block;background:var(--green);color:white;padding:.85rem 1.25rem;border-radius:.9rem}
+footer{border-top:1px solid var(--line);padding-block:1.8rem}
+footer span{margin-right:auto}
+@media(max-width:28rem){nav .brand,footer span{flex-basis:100%}nav{gap:.15rem 1.5rem}}
